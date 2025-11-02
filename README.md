@@ -1,0 +1,2 @@
+# BitcoinApp
+Bitcoin is cool
